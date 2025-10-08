@@ -1,4 +1,15 @@
 .container {
+    display: flex;
+}
+
+.filter-panel {
+    flex: 2;
+}
+
+.main-content {
+    flex: 3;
+    max-width: 1500px;
+    margin-inline: auto;
     background-color: #f0f0f0;
     padding: 30px;
 }
@@ -10,6 +21,10 @@
 
 .todo-item-text {
     font-style: italic;
+}
+
+.task-input {
+    width: 100%;
 }
 
 .task-input,

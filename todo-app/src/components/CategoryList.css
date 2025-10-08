@@ -1,0 +1,21 @@
+.category-item {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 4px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.category-item:hover {
+    background-color: #f0f0f0;
+}
+
+.category-name {
+}
+
+select:invalid {
+    color: #999;
+}
