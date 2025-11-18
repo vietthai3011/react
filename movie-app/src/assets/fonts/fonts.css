@@ -1,0 +1,30 @@
+@font-face {
+    font-family: "Netflix Sans";
+    src:
+        local("NetflixSans-Bold"),
+        url("./NetflixSans/NetflixSans-Bold.woff") format("woff2");
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: "Netflix Sans";
+    src:
+        local("NetflixSans-Light"),
+        url("./NetflixSans/NetflixSans-Light.woff2") format("woff2");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: "Netflix Sans";
+    src:
+        local("NetflixSans-Medium"),
+        url("./NetflixSans/NetflixSans-Medium.woff2") format("woff2");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "Netflix Sans";
+    src:
+        local("NetflixSans-Regular"),
+        url("./NetflixSans/NetflixSans-Regular.woff") format("woff2");
+}
